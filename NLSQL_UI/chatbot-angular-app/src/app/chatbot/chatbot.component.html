@@ -1,0 +1,16 @@
+<div class="chatbot-container">
+  <div class="messages" #scrollMe>
+    <div *ngFor="let message of messages" [ngClass]="{ 'user': message.sender === 'user', 'bot': message.sender === 'bot' }">
+
+      <span [innerHTML]="message.text"></span>
+    </div>
+      <!-- Loader when bot is thinking -->
+  <div *ngIf="isLoading" class="bot">
+    <div class="loader"></div>
+  </div>
+  </div>
+  <div class="input-container">
+    <input [(ngModel)]="userInput" placeholder="Type your message..."  (keydown.enter)="sendMessage()"  />
+    <button (click)="sendMessage()" >Send</button>
+  </div>
+</div>

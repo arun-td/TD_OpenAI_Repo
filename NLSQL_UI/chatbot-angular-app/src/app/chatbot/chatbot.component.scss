@@ -1,0 +1,109 @@
+.chatbot-container {
+  width: 100%;
+  max-width: 500px;
+  margin: 40px auto;
+  border: 1px solid #ddd;
+  padding: 16px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.messages {
+  height: 360px;
+  overflow-y: auto;
+  margin-bottom: 16px;
+  padding: 10px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  scroll-behavior: smooth;
+}
+
+.user {
+  align-self: flex-end;
+  background-color: #e0f0ff;
+  color: #00529b;
+  padding: 10px 14px;
+  border-radius: 16px 16px 0 16px;
+  max-width: 70%;
+  word-wrap: break-word;
+}
+
+.bot {
+  align-self: flex-start;
+  background-color: #e6f5e6;
+  color: #27632a;
+  padding: 10px 14px;
+  border-radius: 16px 16px 16px 0;
+  max-width: 70%;
+  word-wrap: break-word;
+}
+
+.input-container {
+  display: flex;
+  gap: 10px;
+}
+
+.input-container input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.input-container button {
+  background-color: #007bff;
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.input-container button:hover {
+  background-color: #0056b3;
+}
+
+
+.loader {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #007bff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+  ::ng-deep 
+  { table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+  }
+   th,  td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+  }
+   h1, h2, h3 {
+    font-size:1.2rem;
+   }
+
+   h4, h5, h6 {
+    font-size:0.9rem;
+   }
+  }
+ 

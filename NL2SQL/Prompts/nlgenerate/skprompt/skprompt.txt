@@ -1,0 +1,8 @@
+﻿Result Json: 
+                       {{$resultJson}}            
+
+                       Was generated for the objective: 
+                       {{$input}}    
+
+                       For
+                       {{$appContextDetails}}
