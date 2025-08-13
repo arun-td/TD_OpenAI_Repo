@@ -1,0 +1,6 @@
+@NL2SQL_HostAddress = http://localhost:5293
+
+GET {{NL2SQL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
